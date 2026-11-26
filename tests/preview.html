@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>后台视觉验收测试</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef2f6;color:#16283d;font:18px "Segoe UI","Microsoft YaHei",sans-serif}
+header{padding:26px 40px;background:#183951;color:white}h1{margin:0;font-size:32px}header p{margin:8px 0 0;color:#c1d6e5}
+main{display:grid;grid-template-columns:240px 1fr;gap:28px;padding:32px 40px}.panel{background:white;border:1px solid #dbe4ec;border-radius:12px;padding:24px}
+nav{line-height:2.5}.active{background:#deebf8;color:#164f89;border-radius:5px;padding:0 12px}
+h2{font-size:24px;margin:0 0 24px}.cards{display:flex;gap:16px}.card{background:#eff6fb;flex:1;padding:20px;border-radius:8px}.number{font-size:32px;font-weight:600;margin-top:10px}
+table{margin-top:28px;border-collapse:collapse;width:100%;text-align:left}td,th{padding:16px 12px;border-bottom:1px solid #e6edf3}.status{color:#147758}.footer{margin-top:28px;padding:14px;background:#e7f4ee;border-radius:8px}
+@media(max-width:700px){header{padding:24px}main{display:block;padding:20px}nav{margin-bottom:20px}.cards{flex-direction:column}.panel{padding:18px}h1{font-size:27px}td,th{padding:12px 6px}}
+</style>
+<header><h1>订单管理 · 后台截图测试</h1><p>Background visual capture — no foreground activation</p></header>
+<main><nav class="panel"><div class="active">订单总览</div><div>客户管理</div><div>运行记录</div></nav>
+<section class="panel"><h2>验收测试样本</h2><div class="cards"><div class="card">今日订单<div class="number">128</div></div><div class="card">完成订单<div class="number">96</div></div></div>
+<table><thead><tr><th>订单编号</th><th>项目</th><th>状态</th></tr></thead><tbody><tr><td>TEST-2026</td><td>后台截图</td><td class="status">已完成</td></tr><tr><td>TEST-1023</td><td>逐项验收</td><td>待核验</td></tr></tbody></table>
+<div class="footer">Capture fixture only. This message does not prove a visual pass.</div></section></main>
+</html>

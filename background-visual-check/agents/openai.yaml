@@ -1,0 +1,7 @@
+interface:
+  display_name: "后台截图、点击与视觉核验"
+  short_description: "后台查看并点击网页与受支持的软件，点击后验证状态，证据不足不通过"
+  default_prompt: "使用 $background-visual-check 在不抢占前台的情况下查看界面、完成已授权点击，并用截图和预期状态验证结果。"
+
+policy:
+  allow_implicit_invocation: true

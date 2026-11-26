@@ -1,0 +1,14 @@
+/work/
+/.validation/
+/.venv/
+/dist/
+/node_modules/
+__pycache__/
+*.py[cod]
+*.zip
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.har
+*.log

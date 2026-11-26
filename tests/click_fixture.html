@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>后台点击测试</title>
+<style>*{box-sizing:border-box}body{font:18px "Microsoft YaHei",sans-serif;margin:36px;background:#eef3f8;color:#233850}main{padding:28px;background:white;border:1px solid #d8e2ec;border-radius:12px;max-width:900px}h1{font-size:28px;margin:0 0 14px}button{font:inherit;margin:8px 10px 8px 0;padding:12px 20px;border:1px solid #b7cadf;border-radius:6px;background:#e7f0fb;cursor:pointer}button:disabled{color:#9aabbc;background:#f4f6f9}.covered-zone{position:relative;height:88px}.cover{position:absolute;left:0;top:0;width:240px;height:80px;background:#dddfe4;padding:20px;z-index:2}.hover-zone{position:relative;width:260px;height:80px}.hover-cover{display:none;position:absolute;inset:0;background:#ffdbbc;padding:15px}.hover-zone:hover .hover-cover{display:block}.far{position:absolute;top:1600px}output{display:block;padding:16px;background:#e4f4eb;margin:12px 0;font-size:24px}.note{color:#6f8299;font-size:15px}</style>
+<main><h1>后台点击验收</h1><p class="note">测试页由本次任务创建，所有操作只改变本页计数。</p><output id="count">Count: 0</output>
+<button id="increment">计数 +1</button><button id="disabled" disabled>禁用按钮</button><button id="no-effect">无响应按钮</button>
+<div class="covered-zone"><button id="covered">被遮挡的按钮</button><div class="cover">遮挡层：此处不能点击按钮</div></div>
+<button class="duplicate">重复名称</button><button class="duplicate">重复名称</button>
+<div class="hover-zone"><button id="hover">悬停后被遮挡</button><div class="hover-cover">鼠标进入后出现的遮挡层</div></div>
+<button id="far" class="far">当前视口之外</button></main>
+<script>let count=0;for(const id of ['increment','covered','disabled','hover','far'])document.getElementById(id).addEventListener('click',()=>{document.getElementById('count').textContent='Count: '+(++count);});</script></html>
